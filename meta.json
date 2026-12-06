@@ -1,7 +1,7 @@
 {
-  "client_id": "https://cdn.jsdelivr.net/gh/Vhailors/tangem-probe-meta@p2/meta.json",
+  "client_id": "https://cdn.jsdelivr.net/gh/Vhailors/tangem-probe-meta@p3/meta.json",
   "client_name": "authz-verification-probe",
-  "token_endpoint_auth_method": "private_key_jwt",
+  "token_endpoint_auth_method": "none",
   "grant_types": [
     "client_credentials"
   ],

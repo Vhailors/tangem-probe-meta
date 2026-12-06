@@ -1,5 +1,5 @@
 {
-  "client_id": "https://cdn.jsdelivr.net/gh/Vhailors/tangem-probe-meta@main/meta.json",
+  "client_id": "https://cdn.jsdelivr.net/gh/Vhailors/tangem-probe-meta@p2/meta.json",
   "client_name": "authz-verification-probe",
   "token_endpoint_auth_method": "private_key_jwt",
   "grant_types": [
@@ -18,5 +18,6 @@
         "kid": "probe-key-1"
       }
     ]
-  }
+  },
+  "jwks_uri": "https://cdn.jsdelivr.net/gh/Vhailors/tangem-probe-meta@p2/jwks.json"
 }

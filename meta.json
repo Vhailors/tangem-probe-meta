@@ -1,5 +1,5 @@
 {
-  "client_id": "https://gist.githubusercontent.com/Vhailors/70686a899a00a1a3dbaf2c58b2aa9582/raw/meta.json",
+  "client_id": "https://cdn.jsdelivr.net/gh/Vhailors/tangem-probe-meta@main/meta.json",
   "client_name": "authz-verification-probe",
   "token_endpoint_auth_method": "private_key_jwt",
   "grant_types": [
